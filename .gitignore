@@ -1,0 +1,24 @@
+# Environnement Python
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Modèles entraînés
+*.pth
+*.pt
+
+# Données locales
+data/*.npz
+data/*.npy

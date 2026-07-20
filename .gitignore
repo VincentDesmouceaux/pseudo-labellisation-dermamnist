@@ -22,3 +22,7 @@ __pycache__/
 # Données locales
 data/*.npz
 data/*.npy
+
+# Embeddings et modèles calculés
+artifacts/embeddings/
+models/

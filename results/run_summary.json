@@ -1,0 +1,8 @@
+{
+  "device": "mps",
+  "train_size": 7007,
+  "test_size": 2005,
+  "labeled_count": 350,
+  "unlabeled_count": 6657,
+  "readme": "/Users/vincentdesmouceaux/dev/JupyterProject/README.md"
+}
